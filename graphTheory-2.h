@@ -1,6 +1,6 @@
 /*
    CSE106 Project - graphTheory.h
-   Student ID: 2026-02-60-507
+   Student ID: 2026-02-60-501
    This header file declares the graph theory functions.
    Nodes are numbered 0, 1, 2, ... N-1
    Both create functions return dynamically allocated memory.
