@@ -1,6 +1,6 @@
 /*
    CSE106 Project - numberTheory.h
-   Student ID: 2026-02-60-507
+   Student ID: 2026-02-60-501
    This header file declares the number theory functions.
    I wrote the actual code in numberTheory.c file.
 */
