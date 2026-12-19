@@ -1,6 +1,6 @@
 /*
    CSE106 Project - numberTheory.c
-   Student ID: 2026-02-60-507
+   Student ID: 2026-02-60-501
    Here I implemented all functions declared in numberTheory.h
 */
 
